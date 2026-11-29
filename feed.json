@@ -1,19 +1,30 @@
 {
   "version": 1,
   "source": "A12 Champion",
-  "generatedAt": "2026-11-29T08:16:05.685923-05:00",
+  "generatedAt": "2026-11-29T09:37:30.057725-05:00",
   "date": "2026-11-29",
   "forecasts": [
     {
-      "id": "ab8d795cbe3707232a751b8a",
-      "home": "Auxerre",
-      "away": "Marseille",
-      "league": "Ligue 1",
+      "id": "8ef4ef851bb3748f398ddc37",
+      "home": "Fenerbahce",
+      "away": "Erzurumspor",
+      "league": "Super Lig",
+      "scenario": "Victoria local",
+      "probability": 0.8088,
+      "lower": 0.5951,
+      "upper": 0.9241,
+      "kickoff": "2026-11-29T16:00:00+00:00"
+    },
+    {
+      "id": "a1ef363078ece048e68a8628",
+      "home": "Antwerp",
+      "away": "Anderlecht",
+      "league": "Jupiler Pro League",
       "scenario": "Visitante no pierde (X2)",
-      "probability": 0.7768,
-      "lower": 0.5835,
-      "upper": 0.8963,
-      "kickoff": "2026-11-29T14:00:00+00:00"
+      "probability": 0.8284,
+      "lower": 0.3941,
+      "upper": 0.9729,
+      "kickoff": "2026-11-29T15:00:00+00:00"
     },
     {
       "id": "c6e2942975758495cebf3ac5",
@@ -49,28 +60,6 @@
       "kickoff": "2026-11-29T18:00:00+00:00"
     },
     {
-      "id": "8ef4ef851bb3748f398ddc37",
-      "home": "Fenerbahce",
-      "away": "Erzurumspor",
-      "league": "Super Lig",
-      "scenario": "Victoria local",
-      "probability": 0.7976,
-      "lower": 0.5808,
-      "upper": 0.9181,
-      "kickoff": "2026-11-29T16:00:00+00:00"
-    },
-    {
-      "id": "aadca5e619042980277eeeda",
-      "home": "Sunderland",
-      "away": "Tottenham",
-      "league": "Premier League",
-      "scenario": "Visitante no pierde (X2)",
-      "probability": 0.7871,
-      "lower": 0.4975,
-      "upper": 0.9324,
-      "kickoff": "2026-11-29T14:05:00+00:00"
-    },
-    {
       "id": "ceaa69d910e998d13899c38e",
       "home": "Como",
       "away": "Juventus",
@@ -80,39 +69,6 @@
       "lower": 0.5612,
       "upper": 0.91,
       "kickoff": "2026-11-29T19:45:00+00:00"
-    },
-    {
-      "id": "1995d150dd341c332818c4b4",
-      "home": "Crystal Palace",
-      "away": "Hull",
-      "league": "Premier League",
-      "scenario": "Local no pierde (1X)",
-      "probability": 0.7812,
-      "lower": 0.2869,
-      "upper": 0.9694,
-      "kickoff": "2026-11-29T14:05:00+00:00"
-    },
-    {
-      "id": "aa7936d266ef41145dda69f9",
-      "home": "For Sittard",
-      "away": "Heerenveen",
-      "league": "Eredivisie",
-      "scenario": "Visitante no pierde (X2)",
-      "probability": 0.7804,
-      "lower": 0.5261,
-      "upper": 0.9192,
-      "kickoff": "2026-11-29T13:30:00+00:00"
-    },
-    {
-      "id": "a1ef363078ece048e68a8628",
-      "home": "Antwerp",
-      "away": "Anderlecht",
-      "league": "Jupiler Pro League",
-      "scenario": "Visitante no pierde (X2)",
-      "probability": 0.7772,
-      "lower": 0.4743,
-      "upper": 0.931,
-      "kickoff": "2026-11-29T15:00:00+00:00"
     },
     {
       "id": "21b3311f177c1547f2b40140",
@@ -164,21 +120,10 @@
       "away": "Monaco",
       "league": "Ligue 1",
       "scenario": "Local no pierde (1X)",
-      "probability": 0.6982,
-      "lower": 0.4326,
-      "upper": 0.8753,
+      "probability": 0.6983,
+      "lower": 0.4347,
+      "upper": 0.8744,
       "kickoff": "2026-11-29T19:45:00+00:00"
-    },
-    {
-      "id": "257ffa1f8d9ebefaa7fbabbf",
-      "home": "Feyenoord",
-      "away": "Ajax",
-      "league": "Eredivisie",
-      "scenario": "Local no pierde (1X)",
-      "probability": 0.698,
-      "lower": 0.4528,
-      "upper": 0.8659,
-      "kickoff": "2026-11-29T13:30:00+00:00"
     },
     {
       "id": "378e2c712fe4cc41223c05d8",
@@ -208,21 +153,10 @@
       "away": "Sevilla",
       "league": "La Liga",
       "scenario": "Local no pierde (1X)",
-      "probability": 0.7292,
+      "probability": 0.7293,
       "lower": 0.54,
-      "upper": 0.8607,
+      "upper": 0.8608,
       "kickoff": "2026-11-29T20:00:00+00:00"
-    },
-    {
-      "id": "baff336d89b321478af419b6",
-      "home": "Fulham",
-      "away": "Bournemouth",
-      "league": "Premier League",
-      "scenario": "Visitante no pierde (X2)",
-      "probability": 0.6727,
-      "lower": 0.4595,
-      "upper": 0.8324,
-      "kickoff": "2026-11-29T14:05:00+00:00"
     },
     {
       "id": "16088a65a6b1a9895f599dc4",
@@ -264,31 +198,9 @@
       "league": "La Liga",
       "scenario": "Local no pierde (1X)",
       "probability": 0.6553,
-      "lower": 0.4263,
-      "upper": 0.8294,
+      "lower": 0.428,
+      "upper": 0.8285,
       "kickoff": "2026-11-29T17:30:00+00:00"
-    },
-    {
-      "id": "2bd14e01cfaaf2ee93f5888e",
-      "home": "Freiburg",
-      "away": "RB Leipzig",
-      "league": "Bundesliga",
-      "scenario": "Visitante no pierde (X2)",
-      "probability": 0.6307,
-      "lower": 0.3455,
-      "upper": 0.8468,
-      "kickoff": "2026-11-29T14:30:00+00:00"
-    },
-    {
-      "id": "39b4ab7ea151b1001816bcaf",
-      "home": "Brighton",
-      "away": "Newcastle",
-      "league": "Premier League",
-      "scenario": "Victoria local",
-      "probability": 0.6191,
-      "lower": 0.2685,
-      "upper": 0.878,
-      "kickoff": "2026-11-29T14:05:00+00:00"
     }
   ]
 }
