@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "A12 Champion",
-  "generatedAt": "2026-11-29T17:18:08.576241-05:00",
+  "generatedAt": "2026-11-29T22:23:13.992835-05:00",
   "date": "2026-11-30",
   "forecasts": [
     {
@@ -21,9 +21,9 @@
       "away": "Getafe",
       "league": "La Liga",
       "scenario": "Local no pierde (1X)",
-      "probability": 0.7915,
-      "lower": 0.5489,
-      "upper": 0.9221,
+      "probability": 0.8032,
+      "lower": 0.5697,
+      "upper": 0.9263,
       "kickoff": "2026-11-30T20:00:00+00:00"
     },
     {
@@ -32,9 +32,9 @@
       "away": "Atalanta",
       "league": "Serie A",
       "scenario": "Visitante no pierde (X2)",
-      "probability": 0.7856,
-      "lower": 0.5587,
-      "upper": 0.9138,
+      "probability": 0.7932,
+      "lower": 0.5581,
+      "upper": 0.921,
       "kickoff": "2026-11-30T17:30:00+00:00"
     },
     {
@@ -43,9 +43,9 @@
       "away": "Galatasaray",
       "league": "Super Lig",
       "scenario": "Local no pierde (1X)",
-      "probability": 0.6988,
-      "lower": 0.4679,
-      "upper": 0.8596,
+      "probability": 0.7064,
+      "lower": 0.4802,
+      "upper": 0.8624,
       "kickoff": "2026-11-30T18:00:00+00:00"
     },
     {
