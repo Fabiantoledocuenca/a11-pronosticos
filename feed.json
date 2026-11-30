@@ -1,20 +1,9 @@
 {
   "version": 1,
   "source": "A12 Champion",
-  "generatedAt": "2026-11-30T10:15:20.756702-05:00",
+  "generatedAt": "2026-11-30T12:29:31.935802-05:00",
   "date": "2026-11-30",
   "forecasts": [
-    {
-      "id": "acaff32af89698e8b11c9375",
-      "home": "Lecce",
-      "away": "Atalanta",
-      "league": "Serie A",
-      "scenario": "Visitante no pierde (X2)",
-      "probability": 0.7844,
-      "lower": 0.5489,
-      "upper": 0.9158,
-      "kickoff": "2026-11-30T17:30:00+00:00"
-    },
     {
       "id": "03e4dd97fc202521904d86e8",
       "home": "Espanol",
@@ -22,20 +11,9 @@
       "league": "La Liga",
       "scenario": "Local no pierde (1X)",
       "probability": 0.7716,
-      "lower": 0.5349,
-      "upper": 0.9085,
+      "lower": 0.5365,
+      "upper": 0.908,
       "kickoff": "2026-11-30T20:00:00+00:00"
-    },
-    {
-      "id": "c630cf04cc2a19a0d6a45f0e",
-      "home": "Besiktas",
-      "away": "Galatasaray",
-      "league": "Super Lig",
-      "scenario": "Local no pierde (1X)",
-      "probability": 0.7067,
-      "lower": 0.4919,
-      "upper": 0.857,
-      "kickoff": "2026-11-30T18:00:00+00:00"
     },
     {
       "id": "0719b573232f1c2d5060eab5",
@@ -43,21 +21,21 @@
       "away": "Sp Braga",
       "league": "Liga Portugal",
       "scenario": "Victoria visitante",
-      "probability": 0.6842,
-      "lower": 0.4527,
-      "upper": 0.8502,
+      "probability": 0.6841,
+      "lower": 0.4564,
+      "upper": 0.8481,
       "kickoff": "2026-11-30T20:15:00+00:00"
     },
     {
-      "id": "28564d067b7224382a8dc6a4",
-      "home": "Goztep",
-      "away": "Trabzonspor",
+      "id": "c630cf04cc2a19a0d6a45f0e",
+      "home": "Besiktas",
+      "away": "Galatasaray",
       "league": "Super Lig",
-      "scenario": "Visitante no pierde (X2)",
-      "probability": 0.7721,
-      "lower": 0.5706,
-      "upper": 0.8962,
-      "kickoff": "2026-11-30T16:00:00+00:00"
+      "scenario": "Local no pierde (1X)",
+      "probability": 0.7318,
+      "lower": 0.5283,
+      "upper": 0.8692,
+      "kickoff": "2026-11-30T18:00:00+00:00"
     },
     {
       "id": "5f67094f1a8a0d45fee254c0",
@@ -65,9 +43,9 @@
       "away": "Milan",
       "league": "Serie A",
       "scenario": "Victoria visitante",
-      "probability": 0.5497,
-      "lower": 0.3594,
-      "upper": 0.7265,
+      "probability": 0.5671,
+      "lower": 0.3691,
+      "upper": 0.7458,
       "kickoff": "2026-11-30T19:45:00+00:00"
     },
     {
@@ -76,9 +54,9 @@
       "away": "Famalicao",
       "league": "Liga Portugal",
       "scenario": "Visitante no pierde (X2)",
-      "probability": 0.1467,
-      "lower": 0.0376,
-      "upper": 0.4309,
+      "probability": 0.1417,
+      "lower": 0.0342,
+      "upper": 0.4349,
       "kickoff": "2026-11-30T20:15:00+00:00"
     }
   ]
