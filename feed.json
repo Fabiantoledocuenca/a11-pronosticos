@@ -1,20 +1,9 @@
 {
   "version": 1,
   "source": "A12 Champion",
-  "generatedAt": "2026-11-29T22:23:13.992835-05:00",
+  "generatedAt": "2026-11-29T23:34:33.823544-05:00",
   "date": "2026-11-30",
   "forecasts": [
-    {
-      "id": "e96e6535b72667a6fc5c6a8d",
-      "home": "Benfica",
-      "away": "Famalicao",
-      "league": "Liga Portugal",
-      "scenario": "Victoria local",
-      "probability": 0.8412,
-      "lower": 0.5932,
-      "upper": 0.9506,
-      "kickoff": "2026-11-30T20:15:00+00:00"
-    },
     {
       "id": "03e4dd97fc202521904d86e8",
       "home": "Espanol",
@@ -32,9 +21,9 @@
       "away": "Atalanta",
       "league": "Serie A",
       "scenario": "Visitante no pierde (X2)",
-      "probability": 0.7932,
-      "lower": 0.5581,
-      "upper": 0.921,
+      "probability": 0.7867,
+      "lower": 0.5598,
+      "upper": 0.9145,
       "kickoff": "2026-11-30T17:30:00+00:00"
     },
     {
@@ -80,6 +69,17 @@
       "lower": 0.3704,
       "upper": 0.7327,
       "kickoff": "2026-11-30T19:45:00+00:00"
+    },
+    {
+      "id": "e96e6535b72667a6fc5c6a8d",
+      "home": "Benfica",
+      "away": "Famalicao",
+      "league": "Liga Portugal",
+      "scenario": "Visitante no pierde (X2)",
+      "probability": 0.1558,
+      "lower": 0.0459,
+      "upper": 0.4142,
+      "kickoff": "2026-11-30T20:15:00+00:00"
     }
   ]
 }
