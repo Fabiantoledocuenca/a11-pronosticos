@@ -1,63 +1,19 @@
 {
   "version": 1,
   "source": "A12 Champion",
-  "generatedAt": "2026-11-30T12:29:31.935802-05:00",
-  "date": "2026-11-30",
+  "generatedAt": "2026-12-01T01:45:35.090384-05:00",
+  "date": "2026-12-01",
   "forecasts": [
     {
-      "id": "03e4dd97fc202521904d86e8",
-      "home": "Espanol",
-      "away": "Getafe",
-      "league": "La Liga",
+      "id": "149d053fb46314413522fef3",
+      "home": "Coventry",
+      "away": "Ipswich",
+      "league": "Premier League",
       "scenario": "Local no pierde (1X)",
-      "probability": 0.7716,
-      "lower": 0.5365,
-      "upper": 0.908,
-      "kickoff": "2026-11-30T20:00:00+00:00"
-    },
-    {
-      "id": "0719b573232f1c2d5060eab5",
-      "home": "Casa Pia",
-      "away": "Sp Braga",
-      "league": "Liga Portugal",
-      "scenario": "Victoria visitante",
-      "probability": 0.6841,
-      "lower": 0.4564,
-      "upper": 0.8481,
-      "kickoff": "2026-11-30T20:15:00+00:00"
-    },
-    {
-      "id": "c630cf04cc2a19a0d6a45f0e",
-      "home": "Besiktas",
-      "away": "Galatasaray",
-      "league": "Super Lig",
-      "scenario": "Local no pierde (1X)",
-      "probability": 0.7318,
-      "lower": 0.5283,
-      "upper": 0.8692,
-      "kickoff": "2026-11-30T18:00:00+00:00"
-    },
-    {
-      "id": "5f67094f1a8a0d45fee254c0",
-      "home": "Cagliari",
-      "away": "Milan",
-      "league": "Serie A",
-      "scenario": "Victoria visitante",
-      "probability": 0.5671,
-      "lower": 0.3691,
-      "upper": 0.7458,
-      "kickoff": "2026-11-30T19:45:00+00:00"
-    },
-    {
-      "id": "e96e6535b72667a6fc5c6a8d",
-      "home": "Benfica",
-      "away": "Famalicao",
-      "league": "Liga Portugal",
-      "scenario": "Visitante no pierde (X2)",
-      "probability": 0.1417,
-      "lower": 0.0342,
-      "upper": 0.4349,
-      "kickoff": "2026-11-30T20:15:00+00:00"
+      "probability": 0.6884,
+      "lower": 0.4848,
+      "upper": 0.8383,
+      "kickoff": "2026-12-01T20:00:00+00:00"
     }
   ]
 }
