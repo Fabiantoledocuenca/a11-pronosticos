@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "A12 Champion",
-  "generatedAt": "2026-12-02T00:19:50.546567-05:00",
+  "generatedAt": "2026-12-02T00:42:49.284522-05:00",
   "date": "2026-12-02",
   "forecasts": [
     {
@@ -11,8 +11,8 @@
       "league": "Premier League",
       "scenario": "Local no pierde (1X)",
       "probability": 0.8299,
-      "lower": 0.376,
-      "upper": 0.9753,
+      "lower": 0.383,
+      "upper": 0.9746,
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -32,9 +32,9 @@
       "away": "Nott'm Forest",
       "league": "Premier League",
       "scenario": "Visitante no pierde (X2)",
-      "probability": 0.7801,
-      "lower": 0.2577,
-      "upper": 0.9732,
+      "probability": 0.7802,
+      "lower": 0.2607,
+      "upper": 0.9728,
       "kickoff": "2026-12-02T19:30:00+00:00"
     },
     {
@@ -175,9 +175,9 @@
       "away": "Crystal Palace",
       "league": "Premier League",
       "scenario": "Victoria local",
-      "probability": 0.6247,
-      "lower": 0.3067,
-      "upper": 0.8623,
+      "probability": 0.614,
+      "lower": 0.2928,
+      "upper": 0.8594,
       "kickoff": "2026-12-02T19:30:00+00:00"
     }
   ]
