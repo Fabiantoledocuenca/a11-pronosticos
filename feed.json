@@ -1,19 +1,184 @@
 {
   "version": 1,
   "source": "A12 Champion",
-  "generatedAt": "2026-12-01T02:56:59.375415-05:00",
-  "date": "2026-12-01",
+  "generatedAt": "2026-12-02T00:19:50.546567-05:00",
+  "date": "2026-12-02",
   "forecasts": [
     {
-      "id": "149d053fb46314413522fef3",
-      "home": "Coventry",
-      "away": "Ipswich",
+      "id": "91cc0be4bec900278aa37730",
+      "home": "Man City",
+      "away": "Leeds",
       "league": "Premier League",
       "scenario": "Local no pierde (1X)",
-      "probability": 0.6884,
-      "lower": 0.4848,
-      "upper": 0.8383,
-      "kickoff": "2026-12-01T20:00:00+00:00"
+      "probability": 0.8299,
+      "lower": 0.376,
+      "upper": 0.9753,
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "id": "47118f73dc39352cce41b3ad",
+      "home": "Rangers",
+      "away": "Dundee United",
+      "league": "Scottish Premiership",
+      "scenario": "Victoria local",
+      "probability": 0.8142,
+      "lower": 0.5713,
+      "upper": 0.9351,
+      "kickoff": "2026-12-02T19:45:00+00:00"
+    },
+    {
+      "id": "847f3af27865b74e1c3c51bf",
+      "home": "Hull",
+      "away": "Nott'm Forest",
+      "league": "Premier League",
+      "scenario": "Visitante no pierde (X2)",
+      "probability": 0.7801,
+      "lower": 0.2577,
+      "upper": 0.9732,
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "id": "ce7a9d561eb359683e0633f2",
+      "home": "Brentford",
+      "away": "Arsenal",
+      "league": "Premier League",
+      "scenario": "Visitante no pierde (X2)",
+      "probability": 0.7689,
+      "lower": 0.3057,
+      "upper": 0.9617,
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "id": "f29cb9c6d0a705c5e44e4aa5",
+      "home": "St Johnstone",
+      "away": "St Mirren",
+      "league": "Scottish Premiership",
+      "scenario": "Local no pierde (1X)",
+      "probability": 0.7454,
+      "lower": 0.3516,
+      "upper": 0.9405,
+      "kickoff": "2026-12-02T19:45:00+00:00"
+    },
+    {
+      "id": "d5424b8f3b09aa6e48237ee8",
+      "home": "Bournemouth",
+      "away": "Brighton",
+      "league": "Premier League",
+      "scenario": "Local no pierde (1X)",
+      "probability": 0.7269,
+      "lower": 0.4055,
+      "upper": 0.9121,
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "id": "f58065319c28164977ef400c",
+      "home": "Barcelona",
+      "away": "Ath Madrid",
+      "league": "La Liga",
+      "scenario": "Victoria local",
+      "probability": 0.7156,
+      "lower": 0.4798,
+      "upper": 0.8729,
+      "kickoff": "2026-12-02T20:30:00+00:00"
+    },
+    {
+      "id": "f86c291dad3ff229001bc537",
+      "home": "Kilmarnock",
+      "away": "Hibernian",
+      "league": "Scottish Premiership",
+      "scenario": "Visitante no pierde (X2)",
+      "probability": 0.7056,
+      "lower": 0.4464,
+      "upper": 0.8769,
+      "kickoff": "2026-12-02T19:45:00+00:00"
+    },
+    {
+      "id": "b92faf1c14541a134d3aaf04",
+      "home": "Liverpool",
+      "away": "Sunderland",
+      "league": "Premier League",
+      "scenario": "Victoria local",
+      "probability": 0.7755,
+      "lower": 0.5726,
+      "upper": 0.8991,
+      "kickoff": "2026-12-02T19:30:00+00:00"
+    },
+    {
+      "id": "880fd343e694301865e647bd",
+      "home": "Aston Villa",
+      "away": "Everton",
+      "league": "Premier League",
+      "scenario": "Local no pierde (1X)",
+      "probability": 0.7641,
+      "lower": 0.5757,
+      "upper": 0.8855,
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "id": "5e229823214cc319cb26a2e4",
+      "home": "Dundee",
+      "away": "Celtic",
+      "league": "Scottish Premiership",
+      "scenario": "Victoria visitante",
+      "probability": 0.7559,
+      "lower": 0.5523,
+      "upper": 0.886,
+      "kickoff": "2026-12-02T19:45:00+00:00"
+    },
+    {
+      "id": "bb4e9cffda6c6d375966f94e",
+      "home": "Sociedad",
+      "away": "Real Madrid",
+      "league": "La Liga",
+      "scenario": "Victoria visitante",
+      "probability": 0.7156,
+      "lower": 0.5309,
+      "upper": 0.8483,
+      "kickoff": "2026-12-02T18:00:00+00:00"
+    },
+    {
+      "id": "8dc35d098ab2504cf1f46784",
+      "home": "Falkirk",
+      "away": "Motherwell",
+      "league": "Scottish Premiership",
+      "scenario": "Local no pierde (1X)",
+      "probability": 0.6767,
+      "lower": 0.3802,
+      "upper": 0.8772,
+      "kickoff": "2026-12-02T19:45:00+00:00"
+    },
+    {
+      "id": "275d8b8bed7bbb09313ce0e8",
+      "home": "Newcastle",
+      "away": "Man United",
+      "league": "Premier League",
+      "scenario": "Local no pierde (1X)",
+      "probability": 0.6578,
+      "lower": 0.3008,
+      "upper": 0.8957,
+      "kickoff": "2026-12-02T20:15:00+00:00"
+    },
+    {
+      "id": "65e106c2fa29009251e8850b",
+      "home": "Hearts",
+      "away": "Aberdeen",
+      "league": "Scottish Premiership",
+      "scenario": "Victoria local",
+      "probability": 0.6364,
+      "lower": 0.3798,
+      "upper": 0.8334,
+      "kickoff": "2026-12-02T19:45:00+00:00"
+    },
+    {
+      "id": "2391b775e2405a23cd54484a",
+      "home": "Chelsea",
+      "away": "Crystal Palace",
+      "league": "Premier League",
+      "scenario": "Victoria local",
+      "probability": 0.6247,
+      "lower": 0.3067,
+      "upper": 0.8623,
+      "kickoff": "2026-12-02T19:30:00+00:00"
     }
   ]
 }
