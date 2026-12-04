@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "A12 Champion",
-  "generatedAt": "2026-12-04T01:25:13.179973-05:00",
+  "generatedAt": "2026-12-04T01:51:17.050361-05:00",
   "date": "2026-12-04",
   "forecasts": [
     {
@@ -10,9 +10,9 @@
       "away": "Espanol",
       "league": "La Liga",
       "scenario": "Local no pierde (1X)",
-      "probability": 0.7793,
-      "lower": 0.5855,
-      "upper": 0.8982,
+      "probability": 0.7894,
+      "lower": 0.5946,
+      "upper": 0.9055,
       "kickoff": "2026-12-04T20:00:00+00:00"
     },
     {
@@ -54,9 +54,9 @@
       "away": "Rizespor",
       "league": "Super Lig",
       "scenario": "Victoria local",
-      "probability": 0.6808,
-      "lower": 0.4874,
-      "upper": 0.8272,
+      "probability": 0.6995,
+      "lower": 0.5106,
+      "upper": 0.8385,
       "kickoff": "2026-12-04T17:00:00+00:00"
     },
     {
