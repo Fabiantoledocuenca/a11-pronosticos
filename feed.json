@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "A12 Champion",
-  "generatedAt": "2026-12-04T11:29:12.091993-05:00",
+  "generatedAt": "2026-12-04T11:55:51.300768-05:00",
   "date": "2026-12-04",
   "forecasts": [
     {
@@ -47,17 +47,6 @@
       "lower": 0.5259,
       "upper": 0.8602,
       "kickoff": "2026-12-04T19:00:00+00:00"
-    },
-    {
-      "id": "c4af323ad2d8ee654baaa317",
-      "home": "Galatasaray",
-      "away": "Rizespor",
-      "league": "Super Lig",
-      "scenario": "Victoria local",
-      "probability": 0.7188,
-      "lower": 0.536,
-      "upper": 0.8497,
-      "kickoff": "2026-12-04T17:00:00+00:00"
     },
     {
       "id": "85a54982dfa937608b1ac611",
