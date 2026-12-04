@@ -1,19 +1,85 @@
 {
   "version": 1,
   "source": "A12 Champion",
-  "generatedAt": "2026-12-03T02:01:07.539836-05:00",
-  "date": "2026-12-03",
+  "generatedAt": "2026-12-04T01:25:13.179973-05:00",
+  "date": "2026-12-04",
   "forecasts": [
     {
-      "id": "5473e20c81075ed9364dfe3d",
-      "home": "Tottenham",
-      "away": "Fulham",
-      "league": "Premier League",
+      "id": "3943b307e1ccad30aa6db161",
+      "home": "Alaves",
+      "away": "Espanol",
+      "league": "La Liga",
       "scenario": "Local no pierde (1X)",
-      "probability": 0.8118,
-      "lower": 0.598,
-      "upper": 0.926,
-      "kickoff": "2026-12-03T20:00:00+00:00"
+      "probability": 0.7793,
+      "lower": 0.5855,
+      "upper": 0.8982,
+      "kickoff": "2026-12-04T20:00:00+00:00"
+    },
+    {
+      "id": "0920770f3820b683840e0684",
+      "home": "Toulouse",
+      "away": "Paris SG",
+      "league": "Ligue 1",
+      "scenario": "Victoria visitante",
+      "probability": 0.704,
+      "lower": 0.4429,
+      "upper": 0.8768,
+      "kickoff": "2026-12-04T19:45:00+00:00"
+    },
+    {
+      "id": "e4bdd9e90aab48c27e1d949a",
+      "home": "Sheffield United",
+      "away": "West Ham",
+      "league": "Championship",
+      "scenario": "Visitante no pierde (X2)",
+      "probability": 0.6917,
+      "lower": 0.4616,
+      "upper": 0.8545,
+      "kickoff": "2026-12-04T20:00:00+00:00"
+    },
+    {
+      "id": "7dd042964ac90f713d214676",
+      "home": "Telstar",
+      "away": "Groningen",
+      "league": "Eredivisie",
+      "scenario": "Visitante no pierde (X2)",
+      "probability": 0.7071,
+      "lower": 0.5163,
+      "upper": 0.8452,
+      "kickoff": "2026-12-04T19:00:00+00:00"
+    },
+    {
+      "id": "c4af323ad2d8ee654baaa317",
+      "home": "Galatasaray",
+      "away": "Rizespor",
+      "league": "Super Lig",
+      "scenario": "Victoria local",
+      "probability": 0.6808,
+      "lower": 0.4874,
+      "upper": 0.8272,
+      "kickoff": "2026-12-04T17:00:00+00:00"
+    },
+    {
+      "id": "85a54982dfa937608b1ac611",
+      "home": "Bologna",
+      "away": "Roma",
+      "league": "Serie A",
+      "scenario": "Victoria visitante",
+      "probability": 0.5673,
+      "lower": 0.3893,
+      "upper": 0.7294,
+      "kickoff": "2026-12-04T19:45:00+00:00"
+    },
+    {
+      "id": "d3954ffedeee2bd3f1449fe7",
+      "home": "Bayern Munich",
+      "away": "Paderborn",
+      "league": "Bundesliga",
+      "scenario": "Visitante no pierde (X2)",
+      "probability": 0.1343,
+      "lower": 0.0435,
+      "upper": 0.3458,
+      "kickoff": "2026-12-04T19:30:00+00:00"
     }
   ]
 }
