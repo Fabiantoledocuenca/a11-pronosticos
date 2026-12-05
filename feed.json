@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "A12 Champion",
-  "generatedAt": "2026-12-04T19:16:23.386616-05:00",
+  "generatedAt": "2026-12-04T19:53:32.243062-05:00",
   "date": "2026-12-05",
   "forecasts": [
     {
@@ -66,8 +66,8 @@
       "league": "Premier League",
       "scenario": "Local no pierde (1X)",
       "probability": 0.8276,
-      "lower": 0.539,
-      "upper": 0.9517,
+      "lower": 0.5365,
+      "upper": 0.9522,
       "kickoff": "2026-12-05T15:00:00+00:00"
     },
     {
