@@ -1,52 +1,74 @@
 {
   "version": 1,
   "source": "A12 Champion",
-  "generatedAt": "2026-12-06T13:20:25.730273-05:00",
-  "date": "2026-12-06",
+  "generatedAt": "2026-12-06T16:48:30.091668-05:00",
+  "date": "2026-12-07",
   "forecasts": [
     {
-      "id": "2b34d418403e24c1fb774d36",
-      "home": "Milan",
-      "away": "Parma",
-      "league": "Serie A",
-      "scenario": "Victoria local",
-      "probability": 0.7658,
-      "lower": 0.5317,
-      "upper": 0.904,
-      "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "id": "9a59374557f614a401668b88",
-      "home": "Famalicao",
-      "away": "Academico Viseu",
+      "id": "a85286059ff6ca35e8afe79a",
+      "home": "Alverca",
+      "away": "Moreirense",
       "league": "Liga Portugal",
       "scenario": "Local no pierde (1X)",
-      "probability": 0.7586,
-      "lower": 0.414,
-      "upper": 0.9332,
-      "kickoff": "2026-12-06T20:30:00+00:00"
+      "probability": 0.7989,
+      "lower": 0.6074,
+      "upper": 0.9108,
+      "kickoff": "2026-12-07T20:15:00+00:00"
     },
     {
-      "id": "e9fc93179a4ed543e1a1fe16",
-      "home": "Marseille",
-      "away": "Nice",
-      "league": "Ligue 1",
+      "id": "4080ba1fc6bd3f6c21c98575",
+      "home": "Venezia",
+      "away": "Sassuolo",
+      "league": "Serie A",
       "scenario": "Local no pierde (1X)",
-      "probability": 0.7397,
-      "lower": 0.5321,
-      "upper": 0.8765,
-      "kickoff": "2026-12-06T19:45:00+00:00"
+      "probability": 0.7183,
+      "lower": 0.4618,
+      "upper": 0.8834,
+      "kickoff": "2026-12-07T17:30:00+00:00"
     },
     {
-      "id": "f6b2e7eb5a315e19380c781c",
-      "home": "Ath Madrid",
-      "away": "Betis",
+      "id": "130ea5054102603343149fe7",
+      "home": "Kasimpasa",
+      "away": "Goztep",
+      "league": "Super Lig",
+      "scenario": "Local no pierde (1X)",
+      "probability": 0.7282,
+      "lower": 0.5362,
+      "upper": 0.8613,
+      "kickoff": "2026-12-07T17:00:00+00:00"
+    },
+    {
+      "id": "4aa770cd7b81a96719283256",
+      "home": "Sevilla",
+      "away": "Malaga",
       "league": "La Liga",
       "scenario": "Victoria local",
-      "probability": 0.6567,
-      "lower": 0.4526,
-      "upper": 0.8157,
-      "kickoff": "2026-12-06T20:00:00+00:00"
+      "probability": 0.6781,
+      "lower": 0.4797,
+      "upper": 0.828,
+      "kickoff": "2026-12-07T20:00:00+00:00"
+    },
+    {
+      "id": "5db6cc9767cddc003cf5e916",
+      "home": "Hibernian",
+      "away": "Rangers",
+      "league": "Scottish Premiership",
+      "scenario": "Victoria visitante",
+      "probability": 0.6192,
+      "lower": 0.4183,
+      "upper": 0.7861,
+      "kickoff": "2026-12-07T20:00:00+00:00"
+    },
+    {
+      "id": "22e116766a1c1723cea2d47a",
+      "home": "Fiorentina",
+      "away": "Cagliari",
+      "league": "Serie A",
+      "scenario": "Victoria local",
+      "probability": 0.5777,
+      "lower": 0.3541,
+      "upper": 0.7734,
+      "kickoff": "2026-12-07T19:45:00+00:00"
     }
   ]
 }
