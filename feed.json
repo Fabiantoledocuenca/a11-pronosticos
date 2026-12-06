@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "A12 Champion",
-  "generatedAt": "2026-12-05T20:19:03.128329-05:00",
+  "generatedAt": "2026-12-05T22:11:12.592923-05:00",
   "date": "2026-12-06",
   "forecasts": [
     {
@@ -65,10 +65,21 @@
       "away": "Elche",
       "league": "La Liga",
       "scenario": "Local no pierde (1X)",
-      "probability": 0.7662,
-      "lower": 0.4336,
-      "upper": 0.9334,
+      "probability": 0.7725,
+      "lower": 0.4322,
+      "upper": 0.9381,
       "kickoff": "2026-12-06T13:00:00+00:00"
+    },
+    {
+      "id": "323ca1675d21c2a0e622ffff",
+      "home": "Ajax",
+      "away": "Utrecht",
+      "league": "Eredivisie",
+      "scenario": "Victoria local",
+      "probability": 0.7588,
+      "lower": 0.4672,
+      "upper": 0.9187,
+      "kickoff": "2026-12-06T13:30:00+00:00"
     },
     {
       "id": "44d4ee1d6e4ef00ede76a7d7",
@@ -80,17 +91,6 @@
       "lower": 0.3779,
       "upper": 0.9384,
       "kickoff": "2026-12-06T16:30:00+00:00"
-    },
-    {
-      "id": "323ca1675d21c2a0e622ffff",
-      "home": "Ajax",
-      "away": "Utrecht",
-      "league": "Eredivisie",
-      "scenario": "Victoria local",
-      "probability": 0.7524,
-      "lower": 0.455,
-      "upper": 0.9171,
-      "kickoff": "2026-12-06T13:30:00+00:00"
     },
     {
       "id": "4f830c2d0ccb6d07d89942cf",
@@ -115,17 +115,6 @@
       "kickoff": "2026-12-06T16:00:00+00:00"
     },
     {
-      "id": "cfaea0f4ed1641e533757aec",
-      "home": "Rio Ave",
-      "away": "Casa Pia",
-      "league": "Liga Portugal",
-      "scenario": "Local no pierde (1X)",
-      "probability": 0.7205,
-      "lower": 0.4942,
-      "upper": 0.8718,
-      "kickoff": "2026-12-06T15:30:00+00:00"
-    },
-    {
       "id": "6ea9f2dde757d16e0eb2d062",
       "home": "Lazio",
       "away": "Atalanta",
@@ -146,6 +135,17 @@
       "lower": 0.3824,
       "upper": 0.9123,
       "kickoff": "2026-12-06T18:00:00+00:00"
+    },
+    {
+      "id": "cfaea0f4ed1641e533757aec",
+      "home": "Rio Ave",
+      "away": "Casa Pia",
+      "league": "Liga Portugal",
+      "scenario": "Local no pierde (1X)",
+      "probability": 0.71,
+      "lower": 0.4914,
+      "upper": 0.8612,
+      "kickoff": "2026-12-06T15:30:00+00:00"
     },
     {
       "id": "33200725a72da3948b6e77d5",
@@ -181,6 +181,17 @@
       "kickoff": "2026-12-06T14:00:00+00:00"
     },
     {
+      "id": "3adc54350a540741d4ac9696",
+      "home": "Genoa",
+      "away": "Torino",
+      "league": "Serie A",
+      "scenario": "Local no pierde (1X)",
+      "probability": 0.7398,
+      "lower": 0.5542,
+      "upper": 0.8668,
+      "kickoff": "2026-12-06T11:30:00+00:00"
+    },
+    {
       "id": "e9fc93179a4ed543e1a1fe16",
       "home": "Marseille",
       "away": "Nice",
@@ -190,17 +201,6 @@
       "lower": 0.5231,
       "upper": 0.8791,
       "kickoff": "2026-12-06T19:45:00+00:00"
-    },
-    {
-      "id": "3adc54350a540741d4ac9696",
-      "home": "Genoa",
-      "away": "Torino",
-      "league": "Serie A",
-      "scenario": "Local no pierde (1X)",
-      "probability": 0.7379,
-      "lower": 0.5506,
-      "upper": 0.8661,
-      "kickoff": "2026-12-06T11:30:00+00:00"
     },
     {
       "id": "7b5ceea7beabb049c8f1f0e8",
@@ -241,9 +241,9 @@
       "away": "Eyupspor",
       "league": "Super Lig",
       "scenario": "Victoria local",
-      "probability": 0.6771,
-      "lower": 0.4587,
-      "upper": 0.8385,
+      "probability": 0.677,
+      "lower": 0.4623,
+      "upper": 0.8363,
       "kickoff": "2026-12-06T13:00:00+00:00"
     },
     {
