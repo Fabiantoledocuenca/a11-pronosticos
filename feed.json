@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "A12 Champion",
-  "generatedAt": "2026-12-06T22:22:15.176491-05:00",
+  "generatedAt": "2026-12-07T05:35:38.899120-05:00",
   "date": "2026-12-07",
   "forecasts": [
     {
@@ -10,9 +10,9 @@
       "away": "Moreirense",
       "league": "Liga Portugal",
       "scenario": "Local no pierde (1X)",
-      "probability": 0.7989,
-      "lower": 0.6074,
-      "upper": 0.9108,
+      "probability": 0.7942,
+      "lower": 0.5958,
+      "upper": 0.91,
       "kickoff": "2026-12-07T20:15:00+00:00"
     },
     {
@@ -43,9 +43,9 @@
       "away": "Malaga",
       "league": "La Liga",
       "scenario": "Victoria local",
-      "probability": 0.6781,
-      "lower": 0.4797,
-      "upper": 0.828,
+      "probability": 0.6796,
+      "lower": 0.485,
+      "upper": 0.8269,
       "kickoff": "2026-12-07T20:00:00+00:00"
     },
     {
@@ -54,9 +54,9 @@
       "away": "Rangers",
       "league": "Scottish Premiership",
       "scenario": "Victoria visitante",
-      "probability": 0.6345,
-      "lower": 0.4364,
-      "upper": 0.7955,
+      "probability": 0.6554,
+      "lower": 0.4619,
+      "upper": 0.8083,
       "kickoff": "2026-12-07T20:00:00+00:00"
     },
     {
@@ -65,9 +65,9 @@
       "away": "Cagliari",
       "league": "Serie A",
       "scenario": "Victoria local",
-      "probability": 0.5777,
-      "lower": 0.3541,
-      "upper": 0.7734,
+      "probability": 0.567,
+      "lower": 0.3493,
+      "upper": 0.7616,
       "kickoff": "2026-12-07T19:45:00+00:00"
     }
   ]
