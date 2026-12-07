@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "A12 Champion",
-  "generatedAt": "2026-12-06T16:48:30.091668-05:00",
+  "generatedAt": "2026-12-06T20:31:01.544277-05:00",
   "date": "2026-12-07",
   "forecasts": [
     {
@@ -21,9 +21,9 @@
       "away": "Sassuolo",
       "league": "Serie A",
       "scenario": "Local no pierde (1X)",
-      "probability": 0.7183,
-      "lower": 0.4618,
-      "upper": 0.8834,
+      "probability": 0.7184,
+      "lower": 0.4567,
+      "upper": 0.8856,
       "kickoff": "2026-12-07T17:30:00+00:00"
     },
     {
@@ -54,9 +54,9 @@
       "away": "Rangers",
       "league": "Scottish Premiership",
       "scenario": "Victoria visitante",
-      "probability": 0.6192,
-      "lower": 0.4183,
-      "upper": 0.7861,
+      "probability": 0.6345,
+      "lower": 0.4364,
+      "upper": 0.7955,
       "kickoff": "2026-12-07T20:00:00+00:00"
     },
     {
