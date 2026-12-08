@@ -1,74 +1,96 @@
 {
   "version": 1,
   "source": "A12 Champion",
-  "generatedAt": "2026-12-07T10:04:58.307562-05:00",
-  "date": "2026-12-07",
+  "generatedAt": "2026-12-07T19:50:50.613765-05:00",
+  "date": "2026-12-08",
   "forecasts": [
     {
-      "id": "a85286059ff6ca35e8afe79a",
-      "home": "Alverca",
-      "away": "Moreirense",
-      "league": "Liga Portugal",
+      "id": "45517fce1a2dc7382c09fa5c",
+      "home": "Wrexham",
+      "away": "Charlton",
+      "league": "Championship",
       "scenario": "Local no pierde (1X)",
-      "probability": 0.8017,
-      "lower": 0.606,
-      "upper": 0.914,
-      "kickoff": "2026-12-07T20:15:00+00:00"
+      "probability": 0.8131,
+      "lower": 0.6337,
+      "upper": 0.9163,
+      "kickoff": "2026-12-08T19:45:00+00:00"
     },
     {
-      "id": "4080ba1fc6bd3f6c21c98575",
-      "home": "Venezia",
-      "away": "Sassuolo",
-      "league": "Serie A",
+      "id": "0a36d9e43e5ac5ce541fbeff",
+      "home": "West Brom",
+      "away": "Cardiff",
+      "league": "Championship",
       "scenario": "Local no pierde (1X)",
-      "probability": 0.7184,
-      "lower": 0.4562,
-      "upper": 0.8858,
-      "kickoff": "2026-12-07T17:30:00+00:00"
+      "probability": 0.8191,
+      "lower": 0.5127,
+      "upper": 0.9512,
+      "kickoff": "2026-12-08T19:45:00+00:00"
     },
     {
-      "id": "130ea5054102603343149fe7",
-      "home": "Kasimpasa",
-      "away": "Goztep",
-      "league": "Super Lig",
+      "id": "a87a7cb0a66ba9ff90f568c3",
+      "home": "Swansea",
+      "away": "Bolton",
+      "league": "Championship",
       "scenario": "Local no pierde (1X)",
-      "probability": 0.7282,
-      "lower": 0.5362,
-      "upper": 0.8613,
-      "kickoff": "2026-12-07T17:00:00+00:00"
+      "probability": 0.8098,
+      "lower": 0.5709,
+      "upper": 0.9316,
+      "kickoff": "2026-12-08T19:45:00+00:00"
     },
     {
-      "id": "4aa770cd7b81a96719283256",
-      "home": "Sevilla",
-      "away": "Malaga",
-      "league": "La Liga",
+      "id": "f9ea86df65ea340fa8e638df",
+      "home": "Blackburn",
+      "away": "Norwich",
+      "league": "Championship",
+      "scenario": "Visitante no pierde (X2)",
+      "probability": 0.7245,
+      "lower": 0.4717,
+      "upper": 0.8857,
+      "kickoff": "2026-12-08T19:45:00+00:00"
+    },
+    {
+      "id": "2a177dd08eda14511aacab76",
+      "home": "QPR",
+      "away": "Wolves",
+      "league": "Championship",
+      "scenario": "Visitante no pierde (X2)",
+      "probability": 0.7135,
+      "lower": 0.4684,
+      "upper": 0.8757,
+      "kickoff": "2026-12-08T19:45:00+00:00"
+    },
+    {
+      "id": "fa1e4ce5c881afcd5b6911ef",
+      "home": "Millwall",
+      "away": "Sheffield United",
+      "league": "Championship",
+      "scenario": "Local no pierde (1X)",
+      "probability": 0.6741,
+      "lower": 0.4949,
+      "upper": 0.8136,
+      "kickoff": "2026-12-08T19:45:00+00:00"
+    },
+    {
+      "id": "2b6b1b446084cb479fe5e1df",
+      "home": "West Ham",
+      "away": "Middlesbrough",
+      "league": "Championship",
+      "scenario": "Local no pierde (1X)",
+      "probability": 0.6716,
+      "lower": 0.4451,
+      "upper": 0.8391,
+      "kickoff": "2026-12-08T20:00:00+00:00"
+    },
+    {
+      "id": "10e457a8880d7716996a0fca",
+      "home": "Birmingham",
+      "away": "Watford",
+      "league": "Championship",
       "scenario": "Victoria local",
-      "probability": 0.6794,
-      "lower": 0.4836,
-      "upper": 0.8275,
-      "kickoff": "2026-12-07T20:00:00+00:00"
-    },
-    {
-      "id": "5db6cc9767cddc003cf5e916",
-      "home": "Hibernian",
-      "away": "Rangers",
-      "league": "Scottish Premiership",
-      "scenario": "Victoria visitante",
-      "probability": 0.6589,
-      "lower": 0.4693,
-      "upper": 0.8084,
-      "kickoff": "2026-12-07T20:00:00+00:00"
-    },
-    {
-      "id": "22e116766a1c1723cea2d47a",
-      "home": "Fiorentina",
-      "away": "Cagliari",
-      "league": "Serie A",
-      "scenario": "Victoria local",
-      "probability": 0.5763,
-      "lower": 0.3515,
-      "upper": 0.7733,
-      "kickoff": "2026-12-07T19:45:00+00:00"
+      "probability": 0.6705,
+      "lower": 0.4661,
+      "upper": 0.8259,
+      "kickoff": "2026-12-08T20:00:00+00:00"
     }
   ]
 }
