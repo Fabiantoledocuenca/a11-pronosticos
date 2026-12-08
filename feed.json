@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "A12 Champion",
-  "generatedAt": "2026-12-07T19:50:50.613765-05:00",
+  "generatedAt": "2026-12-07T23:58:30.269374-05:00",
   "date": "2026-12-08",
   "forecasts": [
     {
@@ -11,8 +11,8 @@
       "league": "Championship",
       "scenario": "Local no pierde (1X)",
       "probability": 0.8131,
-      "lower": 0.6337,
-      "upper": 0.9163,
+      "lower": 0.6322,
+      "upper": 0.9168,
       "kickoff": "2026-12-08T19:45:00+00:00"
     },
     {
@@ -32,9 +32,9 @@
       "away": "Bolton",
       "league": "Championship",
       "scenario": "Local no pierde (1X)",
-      "probability": 0.8098,
-      "lower": 0.5709,
-      "upper": 0.9316,
+      "probability": 0.8167,
+      "lower": 0.5891,
+      "upper": 0.9326,
       "kickoff": "2026-12-08T19:45:00+00:00"
     },
     {
@@ -43,9 +43,9 @@
       "away": "Norwich",
       "league": "Championship",
       "scenario": "Visitante no pierde (X2)",
-      "probability": 0.7245,
-      "lower": 0.4717,
-      "upper": 0.8857,
+      "probability": 0.7304,
+      "lower": 0.4684,
+      "upper": 0.8928,
       "kickoff": "2026-12-08T19:45:00+00:00"
     },
     {
@@ -58,6 +58,17 @@
       "lower": 0.4684,
       "upper": 0.8757,
       "kickoff": "2026-12-08T19:45:00+00:00"
+    },
+    {
+      "id": "10e457a8880d7716996a0fca",
+      "home": "Birmingham",
+      "away": "Watford",
+      "league": "Championship",
+      "scenario": "Victoria local",
+      "probability": 0.679,
+      "lower": 0.4804,
+      "upper": 0.8288,
+      "kickoff": "2026-12-08T20:00:00+00:00"
     },
     {
       "id": "fa1e4ce5c881afcd5b6911ef",
@@ -76,20 +87,9 @@
       "away": "Middlesbrough",
       "league": "Championship",
       "scenario": "Local no pierde (1X)",
-      "probability": 0.6716,
-      "lower": 0.4451,
-      "upper": 0.8391,
-      "kickoff": "2026-12-08T20:00:00+00:00"
-    },
-    {
-      "id": "10e457a8880d7716996a0fca",
-      "home": "Birmingham",
-      "away": "Watford",
-      "league": "Championship",
-      "scenario": "Victoria local",
-      "probability": 0.6705,
-      "lower": 0.4661,
-      "upper": 0.8259,
+      "probability": 0.6717,
+      "lower": 0.4484,
+      "upper": 0.8373,
       "kickoff": "2026-12-08T20:00:00+00:00"
     }
   ]
