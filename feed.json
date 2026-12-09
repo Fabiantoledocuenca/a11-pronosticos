@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "A12 Champion",
-  "generatedAt": "2026-12-08T22:41:29.946413-05:00",
+  "generatedAt": "2026-12-09T08:45:50.300700-05:00",
   "date": "2026-12-09",
   "forecasts": [
     {
@@ -10,9 +10,9 @@
       "away": "Stoke",
       "league": "Championship",
       "scenario": "Visitante no pierde (X2)",
-      "probability": 0.7115,
-      "lower": 0.4905,
-      "upper": 0.8634,
+      "probability": 0.7219,
+      "lower": 0.4991,
+      "upper": 0.8712,
       "kickoff": "2026-12-09T19:45:00+00:00"
     },
     {
@@ -32,9 +32,9 @@
       "away": "Portsmouth",
       "league": "Championship",
       "scenario": "Visitante no pierde (X2)",
-      "probability": 0.7052,
-      "lower": 0.5177,
-      "upper": 0.8421,
+      "probability": 0.6741,
+      "lower": 0.5024,
+      "upper": 0.8091,
       "kickoff": "2026-12-09T19:45:00+00:00"
     },
     {
@@ -42,10 +42,10 @@
       "home": "Derby",
       "away": "Bristol City",
       "league": "Championship",
-      "scenario": "Local no pierde (1X)",
-      "probability": 0.6501,
-      "lower": 0.476,
-      "upper": 0.7916,
+      "scenario": "Visitante no pierde (X2)",
+      "probability": 0.6623,
+      "lower": 0.4691,
+      "upper": 0.8132,
       "kickoff": "2026-12-09T19:45:00+00:00"
     },
     {
