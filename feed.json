@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "A12 Champion",
-  "generatedAt": "2026-12-08T19:23:50.233723-05:00",
+  "generatedAt": "2026-12-08T22:41:29.946413-05:00",
   "date": "2026-12-09",
   "forecasts": [
     {
@@ -16,17 +16,6 @@
       "kickoff": "2026-12-09T19:45:00+00:00"
     },
     {
-      "id": "1c39f20a4cda9290b72eb012",
-      "home": "Preston",
-      "away": "Portsmouth",
-      "league": "Championship",
-      "scenario": "Visitante no pierde (X2)",
-      "probability": 0.7105,
-      "lower": 0.5187,
-      "upper": 0.8482,
-      "kickoff": "2026-12-09T19:45:00+00:00"
-    },
-    {
       "id": "516574c8a4d85a389f78ca9a",
       "home": "Vallecano",
       "away": "Ath Bilbao",
@@ -36,6 +25,17 @@
       "lower": 0.5026,
       "upper": 0.8504,
       "kickoff": "2026-12-09T19:00:00+00:00"
+    },
+    {
+      "id": "1c39f20a4cda9290b72eb012",
+      "home": "Preston",
+      "away": "Portsmouth",
+      "league": "Championship",
+      "scenario": "Visitante no pierde (X2)",
+      "probability": 0.7052,
+      "lower": 0.5177,
+      "upper": 0.8421,
+      "kickoff": "2026-12-09T19:45:00+00:00"
     },
     {
       "id": "29462d2e7012f6de81fb99e3",
