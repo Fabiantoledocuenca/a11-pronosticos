@@ -1,96 +1,63 @@
 {
   "version": 1,
   "source": "A12 Champion",
-  "generatedAt": "2026-12-08T13:08:30.560786-05:00",
-  "date": "2026-12-08",
+  "generatedAt": "2026-12-08T19:23:50.233723-05:00",
+  "date": "2026-12-09",
   "forecasts": [
     {
-      "id": "45517fce1a2dc7382c09fa5c",
-      "home": "Wrexham",
-      "away": "Charlton",
-      "league": "Championship",
-      "scenario": "Local no pierde (1X)",
-      "probability": 0.8089,
-      "lower": 0.6313,
-      "upper": 0.9128,
-      "kickoff": "2026-12-08T19:45:00+00:00"
-    },
-    {
-      "id": "f9ea86df65ea340fa8e638df",
-      "home": "Blackburn",
-      "away": "Norwich",
+      "id": "09458b4cd6c066dddc2a7c77",
+      "home": "Lincoln",
+      "away": "Stoke",
       "league": "Championship",
       "scenario": "Visitante no pierde (X2)",
-      "probability": 0.732,
-      "lower": 0.4936,
-      "upper": 0.8844,
-      "kickoff": "2026-12-08T19:45:00+00:00"
+      "probability": 0.7115,
+      "lower": 0.4905,
+      "upper": 0.8634,
+      "kickoff": "2026-12-09T19:45:00+00:00"
     },
     {
-      "id": "2a177dd08eda14511aacab76",
-      "home": "QPR",
-      "away": "Wolves",
+      "id": "1c39f20a4cda9290b72eb012",
+      "home": "Preston",
+      "away": "Portsmouth",
       "league": "Championship",
       "scenario": "Visitante no pierde (X2)",
-      "probability": 0.7009,
-      "lower": 0.471,
-      "upper": 0.8605,
-      "kickoff": "2026-12-08T19:45:00+00:00"
+      "probability": 0.7105,
+      "lower": 0.5187,
+      "upper": 0.8482,
+      "kickoff": "2026-12-09T19:45:00+00:00"
     },
     {
-      "id": "2b6b1b446084cb479fe5e1df",
-      "home": "West Ham",
-      "away": "Middlesbrough",
+      "id": "516574c8a4d85a389f78ca9a",
+      "home": "Vallecano",
+      "away": "Ath Bilbao",
+      "league": "La Liga",
+      "scenario": "Visitante no pierde (X2)",
+      "probability": 0.7056,
+      "lower": 0.5026,
+      "upper": 0.8504,
+      "kickoff": "2026-12-09T19:00:00+00:00"
+    },
+    {
+      "id": "29462d2e7012f6de81fb99e3",
+      "home": "Derby",
+      "away": "Bristol City",
       "league": "Championship",
       "scenario": "Local no pierde (1X)",
-      "probability": 0.6959,
-      "lower": 0.4877,
-      "upper": 0.8461,
-      "kickoff": "2026-12-08T20:00:00+00:00"
+      "probability": 0.6501,
+      "lower": 0.476,
+      "upper": 0.7916,
+      "kickoff": "2026-12-09T19:45:00+00:00"
     },
     {
-      "id": "10e457a8880d7716996a0fca",
-      "home": "Birmingham",
-      "away": "Watford",
+      "id": "fbdb62a7fc071e27283b98a7",
+      "home": "Southampton",
+      "away": "Burnley",
       "league": "Championship",
       "scenario": "Victoria local",
-      "probability": 0.708,
-      "lower": 0.5221,
-      "upper": 0.8433,
-      "kickoff": "2026-12-08T20:00:00+00:00"
-    },
-    {
-      "id": "fa1e4ce5c881afcd5b6911ef",
-      "home": "Millwall",
-      "away": "Sheffield United",
-      "league": "Championship",
-      "scenario": "Local no pierde (1X)",
-      "probability": 0.6742,
-      "lower": 0.4972,
-      "upper": 0.8124,
-      "kickoff": "2026-12-08T19:45:00+00:00"
-    },
-    {
-      "id": "0a36d9e43e5ac5ce541fbeff",
-      "home": "West Brom",
-      "away": "Cardiff",
-      "league": "Championship",
-      "scenario": "Victoria local",
-      "probability": 0.6396,
-      "lower": 0.4223,
-      "upper": 0.8116,
-      "kickoff": "2026-12-08T19:45:00+00:00"
-    },
-    {
-      "id": "a87a7cb0a66ba9ff90f568c3",
-      "home": "Swansea",
-      "away": "Bolton",
-      "league": "Championship",
-      "scenario": "Victoria local",
-      "probability": 0.6141,
-      "lower": 0.4294,
-      "upper": 0.7709,
-      "kickoff": "2026-12-08T19:45:00+00:00"
+      "probability": 0.6159,
+      "lower": 0.3612,
+      "upper": 0.8197,
+      "kickoff": "2026-12-09T20:00:00+00:00"
     }
   ]
 }
