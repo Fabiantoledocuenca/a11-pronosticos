@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "A12 Champion",
-  "generatedAt": "2026-12-11T06:13:20.820940-05:00",
+  "generatedAt": "2026-12-11T13:01:32.430024-05:00",
   "date": "2026-12-11",
   "forecasts": [
     {
@@ -10,10 +10,21 @@
       "away": "Sevilla",
       "league": "La Liga",
       "scenario": "Visitante no pierde (X2)",
-      "probability": 0.7768,
-      "lower": 0.5829,
-      "upper": 0.8965,
+      "probability": 0.7907,
+      "lower": 0.5904,
+      "upper": 0.9083,
       "kickoff": "2026-12-11T20:00:00+00:00"
+    },
+    {
+      "id": "5d9c9b8dd799e54ff5eeba49",
+      "home": "Auxerre",
+      "away": "Toulouse",
+      "league": "Ligue 1",
+      "scenario": "Visitante no pierde (X2)",
+      "probability": 0.7957,
+      "lower": 0.5709,
+      "upper": 0.9194,
+      "kickoff": "2026-12-11T19:45:00+00:00"
     },
     {
       "id": "4390ebd02600f6d439464a43",
@@ -21,9 +32,9 @@
       "away": "Schalke 04",
       "league": "Bundesliga",
       "scenario": "Local no pierde (1X)",
-      "probability": 0.6988,
-      "lower": 0.3745,
-      "upper": 0.8999,
+      "probability": 0.7157,
+      "lower": 0.3906,
+      "upper": 0.9082,
       "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
@@ -32,20 +43,9 @@
       "away": "Frosinone",
       "league": "Serie A",
       "scenario": "Visitante no pierde (X2)",
-      "probability": 0.6833,
-      "lower": 0.4286,
-      "upper": 0.8613,
-      "kickoff": "2026-12-11T19:45:00+00:00"
-    },
-    {
-      "id": "5d9c9b8dd799e54ff5eeba49",
-      "home": "Auxerre",
-      "away": "Toulouse",
-      "league": "Ligue 1",
-      "scenario": "Visitante no pierde (X2)",
-      "probability": 0.7818,
-      "lower": 0.5672,
-      "upper": 0.9073,
+      "probability": 0.691,
+      "lower": 0.38,
+      "upper": 0.8909,
       "kickoff": "2026-12-11T19:45:00+00:00"
     },
     {
@@ -54,21 +54,10 @@
       "away": "Arouca",
       "league": "Liga Portugal",
       "scenario": "Visitante no pierde (X2)",
-      "probability": 0.6789,
-      "lower": 0.4928,
-      "upper": 0.8215,
+      "probability": 0.6904,
+      "lower": 0.5006,
+      "upper": 0.8322,
       "kickoff": "2026-12-11T20:15:00+00:00"
-    },
-    {
-      "id": "8b35f91e333db63afade1621",
-      "home": "Corum",
-      "away": "Amedspor",
-      "league": "Super Lig",
-      "scenario": "Local no pierde (1X)",
-      "probability": 0.6761,
-      "lower": 0.4588,
-      "upper": 0.8371,
-      "kickoff": "2026-12-11T17:00:00+00:00"
     },
     {
       "id": "d6883b315c8e775a0bc43f06",
@@ -76,9 +65,9 @@
       "away": "Wrexham",
       "league": "Championship",
       "scenario": "Visitante no pierde (X2)",
-      "probability": 0.674,
-      "lower": 0.4848,
-      "upper": 0.8196,
+      "probability": 0.6663,
+      "lower": 0.4796,
+      "upper": 0.8122,
       "kickoff": "2026-12-11T20:00:00+00:00"
     },
     {
@@ -87,9 +76,9 @@
       "away": "Oud-Heverlee Leuven",
       "league": "Jupiler Pro League",
       "scenario": "Victoria local",
-      "probability": 0.6073,
-      "lower": 0.3952,
-      "upper": 0.7854,
+      "probability": 0.6011,
+      "lower": 0.3839,
+      "upper": 0.7847,
       "kickoff": "2026-12-11T19:45:00+00:00"
     }
   ]
