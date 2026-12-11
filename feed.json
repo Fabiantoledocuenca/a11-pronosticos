@@ -1,7 +1,7 @@
 {
   "version": 1,
   "source": "A12 Champion",
-  "generatedAt": "2026-12-10T16:28:32.721784-05:00",
+  "generatedAt": "2026-12-10T20:28:16.793415-05:00",
   "date": "2026-12-11",
   "forecasts": [
     {
@@ -16,6 +16,17 @@
       "kickoff": "2026-12-11T20:00:00+00:00"
     },
     {
+      "id": "4390ebd02600f6d439464a43",
+      "home": "Hamburg",
+      "away": "Schalke 04",
+      "league": "Bundesliga",
+      "scenario": "Local no pierde (1X)",
+      "probability": 0.697,
+      "lower": 0.378,
+      "upper": 0.897,
+      "kickoff": "2026-12-11T19:30:00+00:00"
+    },
+    {
       "id": "a52ed8b879b9093829320be9",
       "home": "Udinese",
       "away": "Frosinone",
@@ -25,17 +36,6 @@
       "lower": 0.4518,
       "upper": 0.8631,
       "kickoff": "2026-12-11T19:45:00+00:00"
-    },
-    {
-      "id": "4390ebd02600f6d439464a43",
-      "home": "Hamburg",
-      "away": "Schalke 04",
-      "league": "Bundesliga",
-      "scenario": "Local no pierde (1X)",
-      "probability": 0.6884,
-      "lower": 0.3669,
-      "upper": 0.8939,
-      "kickoff": "2026-12-11T19:30:00+00:00"
     },
     {
       "id": "5d9c9b8dd799e54ff5eeba49",
@@ -65,9 +65,9 @@
       "away": "Wrexham",
       "league": "Championship",
       "scenario": "Visitante no pierde (X2)",
-      "probability": 0.6576,
-      "lower": 0.4758,
-      "upper": 0.8025,
+      "probability": 0.6577,
+      "lower": 0.4785,
+      "upper": 0.8009,
       "kickoff": "2026-12-11T20:00:00+00:00"
     },
     {
